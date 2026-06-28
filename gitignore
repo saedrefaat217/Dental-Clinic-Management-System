@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+clinic.db
+invoices/
+venv/
+.env

@@ -1,0 +1,4 @@
+ttkbootstrap
+matplotlib
+reportlab
+Pillow
